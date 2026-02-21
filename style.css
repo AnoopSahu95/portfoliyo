@@ -1,0 +1,163 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #89f7fe, #66a6ff);
+    min-height: 100vh;
+}
+
+
+
+header {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 20px;
+}
+
+
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+
+
+section {
+    width: 100%;
+    min-height: 180px;
+    background: white;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+
+section:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}
+
+/* Section Left Color Bar */
+section::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 6px;
+    height: 100%;
+    border-radius: 20px 0 0 20px;
+    background: linear-gradient(180deg, #667eea, #764ba2);
+}
+
+
+
+h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: #667eea;
+}
+
+
+
+ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+ul li {
+    display: inline-block;
+    padding: 8px 15px;
+    margin: 6px;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #36d1dc, #5b86e5);
+    color: white;
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+ul li:hover {
+    transform: scale(1.1);
+}
+
+
+
+.social-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.social-buttons a {
+    padding: 14px 28px;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+
+.github {
+    background: linear-gradient(45deg, #232526, #414345);
+}
+
+
+.linkedin {
+    background: linear-gradient(45deg, #0077b5, #00a0dc);
+}
+
+
+.social-buttons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+
+
+footer {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+    .social-buttons {
+        flex-direction: column;
+    }
+} 
